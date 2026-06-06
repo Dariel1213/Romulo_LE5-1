@@ -1,0 +1,27 @@
+<h1>Add Post</h1>
+
+<p>
+  <label for="title">Title</label>
+  <br>
+  <input
+    id="title"
+    name="title"
+    type="text"
+    [(ngModel)]="title">
+</p>
+
+<p>
+  <label for="body">Body</label>
+  <br>
+  <textarea
+    id="body"
+    name="body"
+    rows="5"
+    cols="40"
+    [(ngModel)]="body">
+  </textarea>
+</p>
+
+<button (click)="addPost()">
+  Save Post
+</button>

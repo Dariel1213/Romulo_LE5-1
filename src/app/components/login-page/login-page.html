@@ -1,0 +1,23 @@
+<h1>Login</h1>
+
+<label for="username">Username</label>
+<br>
+<input
+  id="username"
+  name="username"
+  type="text"
+  [(ngModel)]="username">
+
+<br><br>
+
+<label for="password">Password</label>
+<br>
+<input
+  id="password"
+  name="password"
+  type="password"
+  [(ngModel)]="password">
+
+<br><br>
+
+<button (click)="login()">Login</button>

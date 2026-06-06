@@ -1,0 +1,10 @@
+<a routerLink="/posts">← Back to List</a>
+
+@if (post) {
+  <h1>{{ post.title }}</h1>
+  <p>{{ post.body }}</p>
+  <p>By {{ post.firstName }} {{ post.lastName }}</p>
+  <p>{{ post.dateCreated }}</p>
+} @else {
+  <p>Loading post...</p>
+}
